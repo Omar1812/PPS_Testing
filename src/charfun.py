@@ -33,7 +33,6 @@ def esPalindromo(cadena):
     # Comparar la cadena con su inversa
     return cadena_limpia == cadena_limpia[::-1]
 
-
 def main():
     """Solicita frases al usuario hasta que escriba salir."""
 
